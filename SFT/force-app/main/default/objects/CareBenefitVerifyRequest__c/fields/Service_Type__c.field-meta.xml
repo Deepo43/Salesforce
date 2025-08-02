@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Type__c</fullName>
+    <label>Service Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Primary Care</fullName>
+                <default>false</default>
+                <label>Primary Care</label>
+            </value>
+            <value>
+                <fullName>Speciality Care</fullName>
+                <default>false</default>
+                <label>Speciality Care</label>
+            </value>
+            <value>
+                <fullName>Emergency Services</fullName>
+                <default>false</default>
+                <label>Emergency Services</label>
+            </value>
+            <value>
+                <fullName>Mental Health</fullName>
+                <default>false</default>
+                <label>Mental Health</label>
+            </value>
+            <value>
+                <fullName>Prescription Drugs</fullName>
+                <default>false</default>
+                <label>Prescription Drugs</label>
+            </value>
+            <value>
+                <fullName>Lab Services</fullName>
+                <default>false</default>
+                <label>Lab Services</label>
+            </value>
+            <value>
+                <fullName>Radiology / Imaging</fullName>
+                <default>false</default>
+                <label>Radiology / Imaging</label>
+            </value>
+            <value>
+                <fullName>Physical Therapy</fullName>
+                <default>false</default>
+                <label>Physical Therapy</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
